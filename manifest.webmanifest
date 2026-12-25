@@ -1,0 +1,17 @@
+{
+	"name": "Christmas Rush",
+	"short_name": "Christmas Rush",
+	"description": "Glide over the village of Everpine and deliver as many gifts as you can before midnight.",
+	"id": "./",
+	"start_url": "./",
+	"scope": "./",
+	"display": "fullscreen",
+	"orientation": "landscape",
+	"background_color": "#0b1422",
+	"theme_color": "#0b1422",
+	"icons": [
+		{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+		{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+		{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+	]
+}
